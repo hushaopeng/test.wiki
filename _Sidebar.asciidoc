@@ -18,30 +18,30 @@ This is a comment block, you can remove it.
 Organize your book chapter by chapter
 ////
 
-link:preface.adoc[preface]
+link:preface.asciidoc[]
 
-include::colophon.adoc[]
+link:colophon.asciidoc[]
 
-include::dedication.adoc[]
+link:dedication.asciidoc[]
 
-include::glossary.adoc[]
+link:glossary.asciidoc[]
 
-include::chapter-01.adoc[]
+link:chapter-01.asciidoc[]
 
-include::chapter-02.adoc[]
+link:chapter-02.asciidoc[]
 
-include::chapter-03.adoc[]
+link:chapter-03.asciidoc[]
 
-include::chapter-04.adoc[]
+link:chapter-04.asciidoc[]
 
-include::chapter-05.adoc[]
+link:chapter-05.asciidoc[]
 
-include::chapter-06.adoc[]
+link:chapter-06.asciidoc[]
 
-include::chapter-07.adoc[]
+link:chapter-07.asciidoc[]
 
-include::chapter-08.adoc[]
+link:chapter-08.asciidoc[]
 
-include::bibliography.adoc[]
+link:bibliography.asciidoc[]
 
-include::index.adoc[]
+link:index.asciidoc[]
