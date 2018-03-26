@@ -18,7 +18,7 @@ This is a comment block, you can remove it.
 Organize your book chapter by chapter
 ////
 
-include::preface.adoc[]
+link:preface.adoc[]
 
 include::colophon.adoc[]
 
