@@ -13,7 +13,53 @@ Change Book Name, Author's Name and Language for your need.
 
 This is a comment block, you can remove it.
 ////
+= Book Name
+Author Name
+:doctype: book
+:encoding: utf-8
+:lang: en
+:toc: left
+:toclevels: 2
+:numbered:
 
+
+////
+Change Book Name, Author's Name and Language for your need.
+
+This is a comment block, you can remove it.
+////
+
+////
+Organize your book chapter by chapter
+////
+
+link:preface.adoc[]
+
+link:colophon.adoc[]
+
+link:dedication.adoc[]
+
+link:glossary.adoc[]
+
+link:chapter-01.adoc[]
+
+link:chapter-02.adoc[]
+
+link:chapter-03.adoc[]
+
+link:chapter-04.adoc[]
+
+link:chapter-05.adoc[]
+
+link:chapter-06.adoc[]
+
+link:chapter-07.adoc[]
+
+link:chapter-08.adoc[]
+
+link:bibliography.adoc[]
+
+link:index.adoc[]
 ////
 Organize your book chapter by chapter
 ////
