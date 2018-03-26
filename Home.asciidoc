@@ -18,11 +18,11 @@ This is a comment block, you can remove it.
 Organize your book chapter by chapter
 ////
 
-link:preface.asciidoc[]
+link:preface.asciidoc[preface]
 
-link:colophon.asciidoc[]
+link:colophon.asciidoc[colophon]
 
-link:dedication.asciidoc[]
+link:dedication.asciidoc[dedication]
 
 link:glossary.asciidoc[]
 
